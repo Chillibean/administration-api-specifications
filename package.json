@@ -40,6 +40,7 @@
   "overrides": {
     "@swagger-api/apidom-reference": {
       "minimatch": "^11.0.1"
-    }
+    },
+    "neotraverse": "1.0.2"
   }
 }
