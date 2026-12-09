@@ -1,5 +1,5 @@
 {
-  "name": "administration-api-specifications",
+  "name": "@chillibean/administration-api-specifications",
   "private": true,
   "version": "5.4.3",
   "type": "module",
@@ -14,18 +14,18 @@
     "preview": "vite preview",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
-    "version": "npm version && chmod +x update-version.sh && ./update-version.sh",
+    "version": "npm version && ./update-version.sh",
     "branch-name": "node ./scripts/branchName.cjs"
   },
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "swagger-ui-react": "^5.34.1"
+    "swagger-ui-react": "^5.36.0"
   },
   "devDependencies": {
     "@commitlint/cli": "19.6.0",
     "@commitlint/config-conventional": "19.6.0",
-    "@redocly/cli": "^2.75.0",
+    "@redocly/cli": "^2.88.0",
     "@types/react": "^18.2.15",
     "@types/react-dom": "^18.2.7",
     "@vitejs/plugin-react": "^4.7.0",
@@ -38,9 +38,6 @@
     "vite": "^6.4.6"
   },
   "overrides": {
-    "@swagger-api/apidom-reference": {
-      "minimatch": "^11.0.1"
-    },
     "neotraverse": "1.0.2"
   }
 }
